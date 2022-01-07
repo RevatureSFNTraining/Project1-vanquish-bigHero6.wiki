@@ -1,6 +1,6 @@
 Welcome to the Project1-vanquish-bigHero6 wiki!
 
-== Stand-ups ==
+## Stand-ups
 
 * [[10 January 2022 stand-up]]
 * [[11 January 2022 stand-up]]
