@@ -27,5 +27,5 @@
 ## Trevor [ He left the meeting after lunch because he didn't feel well ]
 
 * Update: Studied for QC and researched requirements for Project 1
-* Struggle: COVID, tired.
+* Struggle: Resting
 * Plans: Resting and catch up on material
