@@ -24,7 +24,7 @@
 * Struggle: N/A
 * Plans: Study more for PD1 and do experience cloud trailhead
 
-## Trevor
+## Trevor [ He left the meeting after lunch because he didn't feel well ]
 
 * Update: Studied for QC and researched requirements for Project 1
 * Struggle: COVID, tired.
