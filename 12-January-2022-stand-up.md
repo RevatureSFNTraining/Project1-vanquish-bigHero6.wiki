@@ -8,7 +8,7 @@
 
 ## Aileen
 
-* Update: 
+* Update: I tried Experience Cloud site yesterday, did PD 1 practice
 * Struggle: 
 * Plans: 
 
