@@ -26,6 +26,6 @@
 
 ## Trevor
 
-* Update: N/A
-* Struggle: N/A
-* Plans: N/A
+* Update: N/A for today
+* Struggle: N/A for today
+* Plans: N/A for today
