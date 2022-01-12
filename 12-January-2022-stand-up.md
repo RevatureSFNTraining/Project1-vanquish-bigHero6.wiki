@@ -9,8 +9,8 @@
 ## Aileen
 
 * Update: I tried Experience Cloud site yesterday, did PD 1 practice
-* Struggle: 
-* Plans: 
+* Struggle: Proj 0
+* Plans: Continue with Proj 0
 
 ## Alonso
 
