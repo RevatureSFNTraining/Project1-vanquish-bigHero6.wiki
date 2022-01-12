@@ -2,9 +2,9 @@
 
 ## Lee
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Completed trailheads on Experience Cloud and apex
+* Struggle: figuring out how to create the experience cloud
+* Plans: working on Project 1 and studying for the PD1
 
 ## Aileen
 
