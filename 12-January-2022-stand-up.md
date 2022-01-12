@@ -14,9 +14,9 @@
 
 ## Alonso
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Inched up to 61% on Practice Exam 2
+* Struggle: Just keeping up
+* Plans: Move on to Practice Exam 3
 
 ## Phillip
 
