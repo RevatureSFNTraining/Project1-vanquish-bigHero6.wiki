@@ -20,12 +20,12 @@
 
 ## Phillip
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Did Trailheads on Experience Cloud and LWC
+* Struggle: Figuring out how to create the Experience Cloud Website
+* Plans: Work on Project 1 and study for PD1
 
 ## Trevor
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: N/A
+* Struggle: N/A
+* Plans: N/A
