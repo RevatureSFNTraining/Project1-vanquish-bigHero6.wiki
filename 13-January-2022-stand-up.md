@@ -8,9 +8,9 @@
 
 ## Aileen
 
-* Update: 
+* Update: Set up my Experience Cloud site and started modifying it, PD 1 
 * Struggle: 
-* Plans: 
+* Plans: Add a LWC to my site, continue with PD
 
 ## Alonso
 
