@@ -26,6 +26,6 @@
 
 ## Trevor
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Did the practice exams for pd1
+* Struggle: covid
+* Plans: start building the experience site
