@@ -14,9 +14,9 @@
 
 ## Alonso
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Took a break from studying for PD1
+* Struggle: Getting a test to run for it to update coverage
+* Plans: Take Practice Exam 3 tonight
 
 ## Phillip
 
