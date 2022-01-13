@@ -20,9 +20,9 @@
 
 ## Phillip
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Worked on Experience Cloud site w/ adding Knowledge, topics, and articles
+* Struggle: Time management
+* Plans: Study for PD1 and continue Project 1
 
 ## Trevor
 
