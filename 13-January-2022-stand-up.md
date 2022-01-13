@@ -2,9 +2,9 @@
 
 ## Lee
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Set up the base Experience builder site
+* Struggle: time management
+* Plans: Work on the apex part of the project 1 and study for pd1
 
 ## Aileen
 
