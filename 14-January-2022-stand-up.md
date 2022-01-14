@@ -19,9 +19,9 @@
 
 ## Phillip
 
-* Update: 
-* Struggle:
-* Plans:
+* Update: more pd1 studying. redid implementation of sales & service cloud. Did trailhead of reports and dashboards.
+* Struggle: Visualforce and writing test cases for my triggers for project 1
+* Plans: trailhead for visualforce and write apex classes/triggers
 
 ## Trevor
 
