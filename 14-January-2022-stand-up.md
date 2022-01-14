@@ -13,9 +13,9 @@
 
 ## Alonso
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: I got the `http://wagnertubarental.com/` domain
+* Struggle: Visualforce, don't know much about it
+* Plans: Work on images for Project 1
 
 ## Phillip
 
