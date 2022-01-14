@@ -25,6 +25,6 @@
 
 ## Trevor
 
-* Update: 
-* Struggle:
-* Plans: 
+* Update: study for pd1, learn about experience cloud
+* Struggle: visualforce
+* Plans: continue to study, take pd1 exam this weekend
