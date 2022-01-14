@@ -7,9 +7,9 @@
 * Plans: 
 
 ## Aileen
-* Update:
-* Struggle: 
-* Plans: 
+* Update: Did Automation (2 topic exams), doing LWC on Visual Code
+* Struggle: Planning details of Proj1
+* Plans: Full practice PD test tonight
 
 ## Alonso
 
