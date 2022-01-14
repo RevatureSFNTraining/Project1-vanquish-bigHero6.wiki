@@ -2,9 +2,9 @@
 
 ## Lee
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Writing the apex classes and triggers for the experience cloud
+* Struggle: prioritizing pd1 and project 1
+* Plans: Study for the pd1 exam on tuesday 
 
 ## Aileen
 * Update: Did Automation (2 topic exams), doing LWC on Visual Code
