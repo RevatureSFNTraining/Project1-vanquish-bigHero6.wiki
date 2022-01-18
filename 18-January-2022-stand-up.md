@@ -25,6 +25,6 @@
 
 ## Trevor
 
-* Update: 
-* Struggle:
-* Plans: 
+* Update: took the certification exam pd1 and did not pass (64%)
+* Struggle: discouraged
+* Plans: start project 1
