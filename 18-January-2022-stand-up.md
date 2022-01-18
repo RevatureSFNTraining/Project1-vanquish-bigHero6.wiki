@@ -3,8 +3,8 @@
 ## Lee
 
 * Update: taking the PD1 onsite
-* Struggle: 
-* Plans: 
+* Struggle: Figuring out what LWC components and apex on the experience builder
+* Plans: complete the apex part of project 1
 
 ## Aileen  
 * Update: PD1 practice, study material last week, tried different templates on Exp Cloud
