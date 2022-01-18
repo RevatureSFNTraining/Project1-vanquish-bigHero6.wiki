@@ -2,7 +2,7 @@
 
 ## Lee
 
-* Update: 
+* Update: taking the PD1 onsite
 * Struggle: 
 * Plans: 
 
@@ -13,9 +13,9 @@
 
 ## Alonso
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Taking the PD1 at a site close to my house at 11:30 a.m. Eastern
+* Struggle: Just the usual VS Code
+* Plans: Duck out at 11 a.m., back after lunch
 
 ## Phillip
 
