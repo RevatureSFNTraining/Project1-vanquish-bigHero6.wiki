@@ -19,9 +19,9 @@
 
 ## Phillip
 
-* Update: 
-* Struggle:
-* Plans:
+* Update: Worked on Project 1 experience site and PD1 practice test
+* Struggle: Time management
+* Plans: Pd1 last minute studying and qc study
 
 ## Trevor
 
