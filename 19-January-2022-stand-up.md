@@ -20,9 +20,9 @@
 
 ## Phillip
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Toke the PD1 Exam, did not pass
+* Struggle: Time management
+* Plans: Work on Project 1
 
 ## Trevor
 
