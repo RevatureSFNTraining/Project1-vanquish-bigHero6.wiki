@@ -26,6 +26,6 @@
 
 ## Trevor
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Studied revature material/trailheads
+* Struggle: motivation
+* Plans: build p1 site and start apex classes
